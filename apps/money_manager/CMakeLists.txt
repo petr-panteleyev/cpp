@@ -1,5 +1,5 @@
-# Copyright © 2025 Petr Panteleyev
-# SPDX-License-Identifier: BSD-2-Clause
+# Copyright (c) Petr Panteleyev
+# SPDX-License-Identifier: MIT
 
 project(money_manager VERSION 25.11.1 LANGUAGES CXX)
 

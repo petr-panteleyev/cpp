@@ -1,7 +1,7 @@
 # C++
 
-[![License](docs/images/license-bsd-2.svg)](LICENSE)
-![C++](docs/images/cpp-23.svg)
+[![License](badges/license-mit.svg)](LICENSE)
+![C++](badges/cpp-23.svg)
 
 Монорепозиторий для C++.
 

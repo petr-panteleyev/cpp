@@ -1,5 +1,5 @@
-//  Copyright © 2024-2025 Petr Panteleyev
-//  SPDX-License-Identifier: BSD-2-Clause
+// Copyright (c) Petr Panteleyev
+// SPDX-License-Identifier: MIT
 
 #pragma once
 
@@ -18,10 +18,8 @@ class EnumClass {
     bool operator==(const EnumClass &that) const noexcept { return this->ordinal_ == that.ordinal_; }
 
     int operator<=>(const EnumClass &that) const noexcept {
-        if (this->ordinal_ < that.ordinal_)
-            return -1;
-        if (this->ordinal_ > that.ordinal_)
-            return 1;
+        if (this->ordinal_ < that.ordinal_) return -1;
+        if (this->ordinal_ > that.ordinal_) return 1;
         return 0;
     }
 

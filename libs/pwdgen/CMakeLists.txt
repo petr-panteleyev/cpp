@@ -1,5 +1,5 @@
-# Copyright © 2024-2025 Petr Panteleyev
-# SPDX-License-Identifier: BSD-2-Clause
+# Copyright (c) Petr Panteleyev
+# SPDX-License-Identifier: MIT
 
 project(pwdgen VERSION 1.0.0 LANGUAGES CXX)
 

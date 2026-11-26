@@ -1,5 +1,5 @@
-//  Copyright © 2024 Petr Panteleyev
-//  SPDX-License-Identifier: BSD-2-Clause
+// Copyright (c) Petr Panteleyev
+// SPDX-License-Identifier: MIT
 
 #include "cell.hpp"
 #include <gtest/gtest.h>
